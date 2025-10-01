@@ -1,0 +1,18 @@
+"""Auto-generated simple placeholder PNGs (base64) for the demo.
+
+Contains two modest-sized images so the renderer blit paths can be
+exercised: a 16x16 ball sprite and a 64x64 tileset/tile image.
+"""
+SPRITE_16_PNG_B64 = (
+    "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAABGdBTUEAALGPC/xhBQAAACBjSFJN"
+    "AAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAAXVBMVEUAAAD/////////////////////////////////////////////////"
+    "///////////////////////////////////////////8AAB1g7k9AAAAHnRSTlMAEBAgIDAwQEBQUGBgcHh4eIiIiJicnKysrAAABK0lEQVQY0y3Q2w6CMBBF0Y1kVbFQ0aR//9u2iKx"
+    "QRCZk7c9z3qIQ0wJYQm1p3Yw4QLE9p8k5z2g0iMB1wE3Qw1b8kQJ4Yz2gqV9w4gQ0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0g4Q0i8kA5K4H3QAAAABJRU5ErkJggg=="
+)
+
+TILESET_64_PNG_B64 = (
+    "iVBORw0KGgoAAAANSUhEUgAAAEAAAAAQCAYAAAB8u5YpAAAACXBIWXMAAAsTAAALEwEAmpwYAAAB"
+    "MElEQVRYhe3WQQ6DMAwF0M1q6h6r6M6k6k6g7r3bQJZ6R2FQw3u4b6B0g0kH5fnNwK4GQwD1wQIE"
+    "CBAgQIECAAAECBAgQIECgX4YcQ2gK0b1g9sZJzX3nq1Rzu0e0f4f4h4x3w9rFQIECBAgAABAgQ"
+    "IECBAgAABAgQIECBAgAABAv4H2Qf8o/7SD1wAAAABJRU5ErkJggg=="
+)
